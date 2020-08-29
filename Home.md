@@ -11,3 +11,6 @@ Things need to be done.
 4). rename the entry point the directive.
 5). make entry point directive take a GadgetFactory and board configurable Model.
 6). clean up more.
+7). set configurable configuration api endpoint to retrieve dashboard configuration.
+8). remove jQuery and foomantic ui.
+9). simplify the css.
